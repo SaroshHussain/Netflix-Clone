@@ -1,0 +1,585 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html,
+body {
+    overflow: hidden;
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+    overflow-y: auto;
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+
+}
+
+
+.main {
+    background-image: url("assets/navback.jpg");
+    height: 110vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    top: 0;
+    box-shadow: inset 0 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.main .box {
+    height: 100%;
+    width: 100%;
+    opacity: 0.7;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+nav {
+    max-width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 15px 0;
+    position: relative;
+    z-index: 10;
+}
+
+nav svg {
+    color: rgb(229, 9, 20);
+    fill: currentColor;
+    width: clamp(80px, 20vw, 150px);
+}
+
+
+button {
+    background-color: rgb(229, 9, 20);
+    border: none;
+    border-radius: 5px;
+    padding: 8px 16px;
+
+    color: white;
+    font-size: clamp(12px, 2vw, 16px);
+    cursor: pointer;
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    white-space: nowrap;
+}
+
+
+
+button:hover {
+    background-color: rgb(138, 30, 30);
+}
+
+input::placeholder {
+    color: white;
+
+}
+
+
+
+.heading {
+    color: white;
+    position: relative;
+    align-items: center;
+    justify-items: center;
+    margin-top: 80px;
+    padding: 0 20px;
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    line-height: 3;
+
+}
+
+p {
+    font-size: clamp(16px, 3vw, 20px);
+    font-weight: 600;
+}
+
+h5 {
+    font-size: clamp(14px, 2.5vw, 18px);
+    font-weight: 400;
+
+}
+
+h1 {
+    font-size: clamp(28px, 6vw, 55px);
+    line-height: 1.12;
+    font-weight: 900;
+}
+
+.type .btn2 {
+    font-weight: 600;
+    font-size: clamp(16px, 2.5vw, 24px);
+    min-width: 150px;
+    padding: 12px 24px;
+}
+
+.btn2 {
+    background-color: rgb(229, 9, 20);
+    border: none;
+    border-radius: 5px;
+    min-width: 150px;
+    color: white;
+    font-size: clamp(16px, 2.5vw, 24px);
+    font-weight: 600;
+    margin-top: 0;
+
+
+
+}
+
+.con {
+    display: flex;
+
+
+}
+
+.type {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    z-index: 10;
+    margin-top: 25px auto;
+    flex-wrap: wrap;
+}
+
+input {
+    width: 100%;
+    max-width: 800px;
+    min-width: 400px;
+    background-color: black;
+    border: 1px solid white;
+    opacity: 0.6;
+    border-radius: 4px;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 1.2rem;
+}
+
+.box2 {
+    height: 18vh;
+    width: 100%;
+    border-top: 4px solid rgba(229, 9, 20, 0.712);
+    margin-top: 78px;
+    border-radius: 25%;
+    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+    position: relative;
+    z-index: 10px;
+    border-end-start-radius: 30px;
+    border-end-end-radius: 30px;
+
+}
+
+.box2 h2 {
+    color: white;
+    text-align: left;
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    font-weight: 700;
+    margin-top: 40px;
+    font-size: clamp(20px, 4vw, 32px);
+    padding-left: clamp(20px, 10vw, 150px);
+}
+
+.container {
+    height: 48vh;
+    width: 100%;
+    background: black;
+    display: flex;
+    gap: 40px;
+    position: relative;
+    margin-top: 25;
+    justify-content: center;
+    cursor: pointer;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.container .movie {
+    height: 48vh;
+    width: 15vw;
+    margin-top: 25;
+    border-radius: 9px;
+    background-size: cover;
+    flex-shrink: 0;
+
+}
+
+.movie h1 {
+    -webkit-text-stroke: 1.4px;
+    -webkit-text-stroke-color: white;
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    font-weight: 900;
+    font-size: clamp(60px, 12vw, 120px);
+    position: relative;
+    left: -25px;
+    margin-top: 125px;
+}
+
+
+.movie1 {
+    background-image: url("assets/movie1.png");
+
+}
+
+.movie2 {
+    background-image: url("assets/movie2.png");
+
+}
+
+.movie3 {
+    background-image: url("assets/movie3.png");
+
+}
+
+.movie4 {
+    background-image: url("assets/movie4.png");
+
+}
+
+.littleheading h2 {
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    color: white;
+    margin-top: 60px;
+    padding-left: clamp(20px, 10vw, 155px);
+    font-size: clamp(20px, 4vw, 32px);
+}
+
+.container2 {
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+    margin-top: 25px;
+}
+
+.container2 .detail {
+    height: 57vh;
+    width: 18vw;
+
+    border-radius: 20px;
+
+    position: relative;
+    z-index: 10px;
+    color: white;
+    background: radial-gradient(at bottom right,
+            rgba(111, 6, 11, 0.477) 0%,
+            rgba(16, 27, 71, 0.717) 70%,
+            rgba(23, 36, 88, 0.717) 100%);
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+
+}
+
+.container2 .detail p {
+    font-size: clamp(14px, 2vw, 16px);
+    font-weight: 300;
+    color: rgb(201, 200, 200);
+    line-height: 1.5;
+    padding: 3px 24px;
+
+
+}
+
+.container2 .detail h2 {
+    font-size: clamp(18px, 3vw, 24px);
+    padding: 16px 24px;
+}
+
+.detail svg {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    width: clamp(48px, 10vw, 72px);
+    height: auto;
+
+}
+
+.container3 {
+
+    max-width: 1200px;
+    color: white;
+    padding-left: 300px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 24px;
+    margin-bottom: 10px;
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+
+}
+
+.container3 .info {
+
+    height: 15vh;
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 20px;
+    background-color: rgb(48, 48, 48);
+    transition: background-color 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.container3 .info:hover {
+    background-color: rgb(81, 81, 81);
+}
+
+.container3 .info h3 {
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    font-size: clamp(16px, 3vw, 23px);
+    font-weight: 200;
+
+}
+
+.container3 h4 {
+    font-size: clamp(16px, 3vw, 24px);
+    font-weight: 300px;
+}
+
+.container4 .type {
+    margin-top: 19px;
+}
+
+.container4 input {
+    width: 40vw;
+}
+
+.container4 button {
+    width: 16vw;
+    font-size: 3rem;
+}
+
+
+.container4 h5 {
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    color: white;
+    font-size: clamp(14px, 2.5vw, 18px);
+    font-weight: 450;
+    text-align: center;
+    margin-top: 70px;
+
+}
+
+
+footer {
+    font-family: Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    align-items: center;
+    color: gray;
+    margin-top: 80px;
+
+
+}
+
+
+footer p {
+    padding-left: 20vw;
+    font-weight: 360;
+    font-size: clamp(14px, 2vw, 16px);
+
+}
+
+
+footer a {
+    color: rgb(255, 255, 255, 0.7);
+}
+
+
+.grid {
+    font-weight: 360;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(40px, 1fr));
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-top: 25px;
+    padding-left: 20vw;
+    padding-right: 16vw;
+}
+
+.grid a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: clamp(12px, 2vw, 14px);
+}
+
+.gird .faq {
+    border: 2px solid red;
+    box-sizing: border-box;
+    color: white;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.end {
+
+    padding-left: 19vw;
+    margin-top: 60px;
+
+    display: flex;
+}
+
+.end button {
+
+    color: white;
+    display: flex;
+    background-color: black;
+    border: 1px solid white;
+
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 8px;
+}
+
+.lastly p {
+    font-size: clamp(12px, 2vw, 14px);
+    line-height: 2;
+    font-weight: 400px;
+}
+
+.netflix {
+    font-weight: 500;
+}
+
+.lastly p a {
+    color: rgb(23, 23, 239);
+}
+
+.lastly {
+    height: 35vh;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    html,
+    body {
+        overflow: auto;
+    }
+
+    nav {
+        padding: 10px 0;
+    }
+
+    .heading {
+        margin-top: 40px;
+    }
+
+    .type {
+        flex-direction: column;
+    }
+
+    input,
+    .btn2 {
+        width: 100%;
+        max-width: none;
+    }
+
+    .box2 {
+        height: auto;
+    }
+
+    .container {
+        height: auto;
+    }
+
+    .container .h2 {
+        position: relative;
+        z-index: 10;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 15px;
+        padding-top: 20px;
+
+    }
+
+    .container .movie {
+        min-width: 140px;
+        height: 220px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 10px;
+        flex-shrink: 0;
+    }
+
+    .container .movie h1 {
+        font-size: 4rem;
+        left: -10px;
+        margin-top: 140px;
+    }
+
+
+    .container2 {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+
+    }
+
+    .container4 .btn2 {
+        width: 40vw;
+    }
+
+    .container2 .detail {
+        width: 85vw;
+        height: 28vh;
+    }
+
+    .container2 .detail {
+        max-width: none;
+    }
+
+    .container3 {
+        padding: 14px 22px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container3 h4 {
+        text-align: center;
+    }
+
+
+    .container3 .info {
+        width: 70vw;
+        height: 10vh;
+        margin-left: 0;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+}
+
+@media screen and (max-width:480px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
