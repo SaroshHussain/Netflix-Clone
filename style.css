@@ -20,7 +20,7 @@ body {
 
 
 .main {
-    background-image: url("assets/navback.jpg");
+    background-image: url("./navback.jpg");
     height: 110vh;
     background-position: center center;
     background-repeat: no-repeat;
@@ -233,22 +233,22 @@ input {
 
 
 .movie1 {
-    background-image: url("assets/movie1.png");
+    background-image: url("./movie1.png");
 
 }
 
 .movie2 {
-    background-image: url("assets/movie2.png");
+    background-image: url("./movie2.png");
 
 }
 
 .movie3 {
-    background-image: url("assets/movie3.png");
+    background-image: url("./movie3.png");
 
 }
 
 .movie4 {
-    background-image: url("assets/movie4.png");
+    background-image: url("./movie4.png");
 
 }
 
@@ -582,4 +582,5 @@ footer a {
     .grid {
         grid-template-columns: 1fr;
     }
+
 }
